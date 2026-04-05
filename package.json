@@ -1,0 +1,12 @@
+{
+  "name": "pg-management-monorepo",
+  "private": true,
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm -w server run dev & npm -w web run dev",
+    "install:all": "npm -w server i && npm -w web i"
+  }
+}
